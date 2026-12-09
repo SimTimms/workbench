@@ -1,0 +1,8 @@
+{
+  "name": "ticket-hub",
+  "private": true,
+  "type": "module",
+  "description": "Local web app for tickets, worktrees, notes and Claude agents",
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": { "marked": "^15.0.0" }
+}

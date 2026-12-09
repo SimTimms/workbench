@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="hub-token" content="__TOKEN__">
+  <title>Ticket hub</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside id="side">
+    <header class="brand">Ticket hub</header>
+    <nav class="tabs">
+      <button data-tab="board" class="on">Tickets</button>
+      <button data-tab="notes">Notes</button>
+    </nav>
+    <div id="board" class="pane"></div>
+    <div id="notes" class="pane" hidden>
+      <input id="note-filter" type="search" placeholder="Find a note">
+      <ul id="note-list"></ul>
+    </div>
+  </aside>
+
+  <main id="main">
+    <div class="empty">Pick a ticket or a note on the left.</div>
+  </main>
+
+  <section id="chat">
+    <header>
+      <div class="chat-title">Code chat</div>
+      <select id="chat-ticket" title="Ticket whose code is watched"></select>
+    </header>
+    <div id="chat-status" class="muted"></div>
+    <div id="chat-log"></div>
+    <form id="chat-form">
+      <textarea id="chat-input" rows="2" placeholder="Say something or ask a question"></textarea>
+      <div class="chat-actions">
+        <button type="button" id="chat-look">Look now</button>
+        <button type="button" id="chat-pause">Pause</button>
+        <button type="button" id="team-toggle" title="Every 5 minutes, check Jira for what the team is doing">Team news</button>
+        <button type="button" id="chat-clear" class="quiet">New chat</button>
+        <button type="submit" class="primary">Send</button>
+      </div>
+    </form>
+  </section>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
